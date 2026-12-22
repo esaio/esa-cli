@@ -1,6 +1,6 @@
 {
   "name": "@esaio/esa-cli",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "description": "Official CLI for esa.io",
   "type": "module",
   "main": "bin/index.js",
