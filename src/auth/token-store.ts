@@ -26,10 +26,7 @@ import {
 import type { TokenSet } from "./types.js";
 
 export type Backend =
-  | "keychain"
-  | "credential-manager"
-  | "secret-service"
-  | "encrypted-file";
+  "keychain" | "credential-manager" | "secret-service" | "encrypted-file";
 
 let cachedBackend: Backend | undefined;
 
